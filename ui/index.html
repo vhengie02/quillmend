@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quillmend</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Quillmend</h1>
+      <p class="sub">Select text anywhere, press your hotkey, and it gets fixed.</p>
+    </header>
+
+    <form id="settings">
+      <label class="field">
+        <span>Anthropic API key</span>
+        <input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" />
+        <small id="keyState"></small>
+      </label>
+
+      <label class="field">
+        <span>Hotkey</span>
+        <input id="hotkey" type="text" spellcheck="false" />
+        <small>Example: ctrl+alt+space, ctrl+shift+f</small>
+      </label>
+
+      <label class="field">
+        <span>Model</span>
+        <input id="model" type="text" spellcheck="false" />
+      </label>
+
+      <label class="check">
+        <input id="enabled" type="checkbox" />
+        <span>Enabled</span>
+      </label>
+
+      <button type="submit">Save</button>
+      <p id="saveMsg" class="msg" role="status"></p>
+    </form>
+
+    <section class="try">
+      <h2>Try it</h2>
+      <textarea id="tryInput" rows="3" spellcheck="false">i realy dont know were teh time went</textarea>
+      <button id="tryBtn" type="button">Fix</button>
+      <p id="tryOut" class="out"></p>
+    </section>
+
+    <footer>Last hotkey run: <span id="status">—</span></footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

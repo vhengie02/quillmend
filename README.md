@@ -49,3 +49,7 @@ cd src-tauri && cargo test
 ## Privacy
 
 Quillmend does not log keystrokes. Only the text you select (or the current line) is sent to the Anthropic API when you press the hotkey.
+
+## License
+
+[MIT](LICENSE)

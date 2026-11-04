@@ -2,6 +2,7 @@
 name = "quillmend"
 version = "0.1.0"
 description = "System-wide AI autocorrect"
+license = "MIT"
 edition = "2021"
 
 [lib]
